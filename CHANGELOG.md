@@ -1,5 +1,10 @@
 # What's new in GameBot
 
+## 0.2.4 (7 Dec 2026)
+
+- New: After an update, a window shows what's new in that version, once.
+- New: Settings → What's new lists the changes in every version.
+
 ## 0.2.3 (7 Dec 2026)
 
 - New: Account tabs sit in a grid, up to 5 per row and 2 rows on screen. With more tabs, show the other rows with ▲ ▼ next to + Tab, or the mouse wheel over the tab heads.
