@@ -1,5 +1,10 @@
 # What's new in GameBot
 
+## 0.2.5 (7 Dec 2026)
+
+- New: Moving to another computer no longer needs us. Log in on the new computer and choose "Move it to this computer"; the old one is signed out within 5 minutes. A login can move 5 times in 30 days.
+- Improved: The app checks your subscription every 5 minutes instead of every 30.
+
 ## 0.2.4 (7 Dec 2026)
 
 - New: After an update, a window shows what's new in that version, once.
