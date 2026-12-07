@@ -6,3 +6,5 @@ Get the latest version from [Releases](https://github.com/theglobaldevs/gamebot-
 - **Mac:** `GameBot_<version>_x64.dmg`. Drag GameBot into Applications. The first time you open it, right-click the app and choose **Open**.
 
 You need a GameBot username and password to use the app. Once it's installed, GameBot updates itself.
+
+What is new in each version: [CHANGELOG.md](CHANGELOG.md).
