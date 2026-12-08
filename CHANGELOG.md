@@ -1,5 +1,18 @@
 # What's new in GameBot
 
+## 0.2.6 (8 Dec 2026)
+
+- New: Settings → Fit stake to balance. When an account's balance can't cover the Target profit stake, that tab bets its whole balance instead, so you no longer have to lower Target profit by hand and miss the goal. Target profit stays the most any bet aims for. A tab whose balance is below the minimum stake doesn't bet, and the log says why. Tabs that were lowered show "· fit" next to their stake.
+- Improved: Bets go in faster after a goal. Each account finds Place Bet and the other buttons before the goal, so it clicks almost the moment the goal is seen, even when the odds change at the goal.
+- Improved: While a match is watched, GameBot asks Mac and Windows for full speed and keeps the computer and the screen awake. A dark or locked screen made Confirm late.
+- New: A small note beside "Watching" when the laptop is on battery or in Low Power Mode (Battery saver on Windows), since bets go in slower then.
+- New: Settings → Record Betano feed (speed test) saves what Betano's page receives during a match, to measure whether goals can be seen earlier.
+- Fixed: An unticked account could still bet if its own page showed the goal.
+- Fixed: An account tab moved to another match could bet on that match's goals.
+- Fixed: A bet is never placed with a stake other than the Target profit stake: if the stake can't be entered, that tab doesn't bet and the log says "Place Bet held".
+- Fixed: After a goal, the next goal sometimes didn't click Place Bet when SportyBet kept the same button.
+- Fixed: On Windows, the What's new window showed no changes.
+
 ## 0.2.5 (7 Dec 2026)
 
 - New: Moving to another computer no longer needs us. Log in on the new computer and choose "Move it to this computer"; the old one is signed out within 5 minutes. A login can move 5 times in 30 days.
