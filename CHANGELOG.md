@@ -1,5 +1,13 @@
 # What's new in GameBot
 
+## 0.2.7 (10 Dec 2026)
+
+- New: MSport accounts. Each account tab has a site picker in its head (SportyBet or MSport), so some tabs can bet on SportyBet and others on MSport at the same time. The bot follows each tab's own site.
+- New: bet365 can be #0. The red button next to the address bar switches #0 between Betano and bet365, and "Watch this match" works on bet365's match pages.
+- Improved: Fit stake to balance also works on MSport: each MSport tab reads its own balance from MSport before the goal.
+- Improved: The phone, password and Login fields are gone from the tab heads. Log in on the site itself in each tab, once; the tab remembers it.
+- Improved: The address bar at the top is now #0's address only.
+
 ## 0.2.6 (8 Dec 2026)
 
 - New: Settings → Fit stake to balance. When an account's balance can't cover the Target profit stake, that tab bets its whole balance instead, so you no longer have to lower Target profit by hand and miss the goal. Target profit stays the most any bet aims for. A tab whose balance is below the minimum stake doesn't bet, and the log says why. Tabs that were lowered show "· fit" next to their stake.
