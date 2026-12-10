@@ -1,5 +1,9 @@
 # What's new in GameBot
 
+## 0.2.8 (10 Dec 2026)
+
+- Fixed: On Windows, switching #0 to bet365 left #0 blank. Switching between Betano and bet365 is also quicker now.
+
 ## 0.2.7 (10 Dec 2026)
 
 - New: MSport accounts. Each account tab has a site picker in its head (SportyBet or MSport), so some tabs can bet on SportyBet and others on MSport at the same time. The bot follows each tab's own site.
