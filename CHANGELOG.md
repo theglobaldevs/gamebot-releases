@@ -1,5 +1,11 @@
 # What's new in GameBot
 
+## 0.2.12 (11 Dec 2026)
+
+- Fixed: A settings file saved with an older Notepad on Windows was ignored, and the next save put the default settings over yours. It is read normally now.
+- Improved: Every release is now tried on Windows itself before it goes out: GameBot is installed and run on a Windows test machine, with bet365 in #0 and SportyBet in the tabs.
+- Improved: GameBot's code is reorganised to make room for the next features. Nothing changes in how it works.
+
 ## 0.2.11 (11 Dec 2026)
 
 - Improved: Mirror click reaches a button that appears a moment after your click (a panel opening, say) in about 1 ms instead of about 30 ms.
