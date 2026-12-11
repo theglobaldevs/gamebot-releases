@@ -1,5 +1,15 @@
 # What's new in GameBot
 
+## 0.2.9 (11 Dec 2026)
+
+- New: #0 has a site picker in its head, like the account tabs. It replaces the red button: pick Betano, bet365, SportyBet or MSport to watch matches on. The address bar stays for exact match links.
+- New: SportyBet and MSport can be #0's site too, with "Watch this match" on their live match pages.
+- Improved: A site is either watched in #0 or bet on in the tabs, never both at once. #0's picker hides the sites your tabs bet on, and the tabs' pickers hide #0's site. Changing one picker never moves another tab: move it first to free its site.
+- Fixed: On Windows, bet365 in #0 stayed on grey placeholders and never showed its live matches. bet365 turns away embedded browsers; #0 now presents itself like Microsoft Edge.
+- Fixed: Sync scroll moved every tab, ticked or not, and tabs on other sites too. It now moves only the ticked tabs on the same site, like Mirror click.
+- Fixed: On Windows, the tabs' heads (the tick box and the site picker) stayed hidden after opening the app until + Tab was pressed.
+- Improved: Your sites and settings carry over. If #0 and a tab were on the same site, #0 moves to another site and the tabs stay as they were.
+
 ## 0.2.8 (10 Dec 2026)
 
 - Fixed: On Windows, switching #0 to bet365 left #0 blank. Switching between Betano and bet365 is also quicker now.
