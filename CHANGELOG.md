@@ -1,5 +1,11 @@
 # What's new in GameBot
 
+## 0.2.11 (11 Dec 2026)
+
+- Improved: Mirror click reaches a button that appears a moment after your click (a panel opening, say) in about 1 ms instead of about 30 ms.
+- Improved: When bet365 or Betano redraws its scoreboard at a goal, #0 reads the new score at once instead of up to 100 ms later.
+- Improved: Stake entry and the waits for bet buttons react the instant the page changes, with no 10 ms pause in between.
+
 ## 0.2.10 (11 Dec 2026)
 
 - Improved: Settings shows only what you need: Tab layout and Fit stake to balance. The technical options are hidden.
