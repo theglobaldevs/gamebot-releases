@@ -1,5 +1,12 @@
 # What's new in GameBot
 
+## 0.2.10 (11 Dec 2026)
+
+- Improved: Settings shows only what you need: Tab layout and Fit stake to balance. The technical options are hidden.
+- Improved: What's new is no longer in Settings. It still shows once after each update.
+- Improved: Sync scroll is part of Mirror click now. With Mirror click, the ticked tabs on the same site follow your scrolling as well as your clicks, so the Sync scroll box is gone.
+- Improved: Lighter tabs. Each tab now watches its cash-out amount instead of searching the whole page for it four times a second, and the match recorder costs nothing unless it is switched on.
+
 ## 0.2.9 (11 Dec 2026)
 
 - New: #0 has a site picker in its head, like the account tabs. It replaces the red button: pick Betano, bet365, SportyBet or MSport to watch matches on. The address bar stays for exact match links.
