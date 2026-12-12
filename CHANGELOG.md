@@ -1,5 +1,11 @@
 # What's new in GameBot
 
+## 0.2.13 (12 Dec 2026)
+
+- New: Watch more matches at once. + Match opens another window on its own match, with the same accounts: tab #1 there is the same login as tab #1 here. Each window keeps its own match and settings, even after a restart.
+- New: Settings shows how many tabs this computer runs well, in all windows together, and GameBot tells you when you open more than that. It counts how fast the processor is, not just its cores.
+- New: Shortcuts: Cmd+T (Windows: Ctrl+T) opens a tab, Cmd+N (Ctrl+N) a match window, Cmd+, (Ctrl+,) Settings. Settings lists them.
+
 ## 0.2.12 (11 Dec 2026)
 
 - Fixed: A settings file saved with an older Notepad on Windows was ignored, and the next save put the default settings over yours. It is read normally now.
