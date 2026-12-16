@@ -1,5 +1,9 @@
 # What's new in GameBot
 
+## 0.2.14 (16 Dec 2026)
+
+- Fixed: After Log out, logging in on another computer said the login was still used on the old one. Log out now frees it, so you can log in on another computer straight away, and it doesn't count as one of your moves.
+
 ## 0.2.13 (12 Dec 2026)
 
 - New: Watch more matches at once. + Match opens another window on its own match, with the same accounts: tab #1 there is the same login as tab #1 here. Each window keeps its own match and settings, even after a restart.
