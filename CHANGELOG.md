@@ -1,5 +1,9 @@
 # What's new in GameBot
 
+## 0.2.15 (19 Dec 2026)
+
+- Fixed: When the computer's date or time is wrong, GameBot now says so, instead of asking you to check your internet. Other connection problems now show what went wrong.
+
 ## 0.2.14 (16 Dec 2026)
 
 - Fixed: After Log out, logging in on another computer said the login was still used on the old one. Log out now frees it, so you can log in on another computer straight away, and it doesn't count as one of your moves.
