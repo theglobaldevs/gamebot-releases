@@ -1,5 +1,11 @@
 # What's new in GameBot
 
+## 0.3.0 (20 Dec 2026)
+
+- New: Teach. Tick it, place one small bet by hand, and GameBot learns where the site's stake box, odds and buttons are. You see what it learned before it is saved.
+- New: Add another betting site by its address, in Settings. It then appears in each tab's list of sites; Teach it with one bet placed by hand.
+- New: The betting sites' settings update by themselves. When a site changes its pages, or a new site is added, GameBot picks up the fix within a few hours, without installing an update or restarting, and never while a match is watched. Sites you changed yourself in Settings are left as you made them.
+
 ## 0.2.15 (19 Dec 2026)
 
 - Fixed: When the computer's date or time is wrong, GameBot now says so, instead of asking you to check your internet. Other connection problems now show what went wrong.
