@@ -1,5 +1,10 @@
 # What's new in GameBot
 
+## 0.3.2 (24 Dec 2026)
+
+- Fixed: Teach now works on sites that show the stake as plain text and have their own number keys (football.com). It learns the stake box and the keys, and Target profit and Fit stake to balance then type the stake there by themselves.
+- Improved: What Teach learns for a site's odds and balance now hangs on the page's own named parts, so it keeps working when the site changes its look.
+
 ## 0.3.1 (24 Dec 2026)
 
 - New: Teach now also learns where a site shows your balance, so Fit stake to balance works on any site you teach, not only SportyBet and MSport. Log in and have your balance showing when you untick Teach; the review screen shows what it found.
