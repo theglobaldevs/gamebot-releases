@@ -1,5 +1,9 @@
 # What's new in GameBot
 
+## 0.3.1 (24 Dec 2026)
+
+- New: Teach now also learns where a site shows your balance, so Fit stake to balance works on any site you teach, not only SportyBet and MSport. Log in and have your balance showing when you untick Teach; the review screen shows what it found.
+
 ## 0.3.0 (20 Dec 2026)
 
 - New: Teach. Tick it, place one small bet by hand, and GameBot learns where the site's stake box, odds and buttons are. You see what it learned before it is saved.
