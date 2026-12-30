@@ -1,5 +1,10 @@
 # What's new in GameBot
 
+## 0.3.3 (30 Dec 2026)
+
+- Fixed: On football.com, Fit stake to balance now knows your balance on every page, including an open match. Before, it only knew it on pages that show the balance, and typed the full Target profit stake on the others. You don't need to Teach the site again.
+- Improved: On any site you taught, GameBot now reads your balance wherever the site shows it, and remembers the last one when a page shows none.
+
 ## 0.3.2 (24 Dec 2026)
 
 - Fixed: Teach now works on sites that show the stake as plain text and have their own number keys (football.com). It learns the stake box and the keys, and Target profit and Fit stake to balance then type the stake there by themselves.
