@@ -1,5 +1,11 @@
 # What's new in GameBot
 
+## 0.4.0 (30 Dec 2026)
+
+- New: Share a site you taught. When you save what Teach learned, tick "Share this site with other GameBot users". Only where the buttons and boxes are on the site is sent, never your login, balance or bets, and it is checked before anyone else gets it.
+- New: When you add a betting site in Settings, GameBot looks for settings already shared for it. If there are some, the site is ready to use without Teach. Sites you don't add are never downloaded.
+- Fixed: On sites where one button accepts the new odds and places the bet together ("Accept Changes and Place Bet" on football.com), GameBot now counts it as the bet and doesn't press Place Bet again after it. With Auto accept odds off, it leaves that button to you.
+
 ## 0.3.3 (30 Dec 2026)
 
 - Fixed: On football.com, Fit stake to balance now knows your balance on every page, including an open match. Before, it only knew it on pages that show the balance, and typed the full Target profit stake on the others. You don't need to Teach the site again.
