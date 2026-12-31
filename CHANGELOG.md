@@ -1,5 +1,16 @@
 # What's new in GameBot
 
+## 0.4.1 (31 Dec 2026)
+
+- Fixed: After a bet, the next stake uses your new balance right away on football.com, MSport and other sites with their own balance. Before, it could use the balance from before the bet for up to 20 seconds. Bets you place by hand count too.
+- Fixed: One goal now means one bet on sites that place the bet as soon as Place Bet is pressed. When such a site answered slowly or redrew its button, GameBot could press again and bet more than once.
+- Fixed: Stop, and unticking a tab, now also end a goal bet or a Rebet that is still waiting in that tab.
+- Fixed: Auto confirm only presses the Confirm of the bet GameBot just placed, never one that was already open, such as a cash-out.
+- Fixed: The stake no longer stays wrong when the site redraws the bet slip while the stake is being typed, or keeps an old slip hidden on the page.
+- Improved: With Target profit on, GameBot waits when it can't read the odds, instead of betting whatever amount is in the box.
+- Improved: When a tab's balance is below the site's minimum stake, the tab now says "no bet" with the balance, instead of keeping the old stake on show.
+- Improved: Safer against adverts and pages that try to send GameBot a goal that never happened, and a rare freeze is gone.
+
 ## 0.4.0 (30 Dec 2026)
 
 - New: Share a site you taught. When you save what Teach learned, tick "Share this site with other GameBot users". Only where the buttons and boxes are on the site is sent, never your login, balance or bets, and it is checked before anyone else gets it.
